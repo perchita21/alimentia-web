@@ -1,27 +1,19 @@
 /* Alimentia: the website wears the look of the app.
-   A very light green ground with white cards, the deep green of the brand, ONE warm colour beside it,
-   dark-green ink instead of black, and Nunito. Cards have no coloured border and their shadows are wide and faint. */
-@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800&display=swap');
+   A kitchen notebook: warm paper, dark-green ink instead of black, the deep green of the brand and ONE warm colour
+   beside it. Titles and the names of things are set in Fraunces, everything else in Nunito. No cards, no shadows,
+   no pills: thin lines and air keep things apart, and each view has one filled button. */
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,600&family=Nunito:wght@500;600;700;800&display=swap');
 
 :root {
   --primary: #14785A;
   --primary-dark: #0F5F47;
-  --primary-light: #E3F4EC;
   --accent: #B5561C;
-  --accent-light: #FDEBDD;
   --text: #1E2B24;
   --text-muted: #55635B;
-  --bg: #F4F7F1;
-  --surface: #FFFFFF;
-  --surface-alt: #EDF1E9;
-  --border: #E1E7DC;
-  --danger: #E24B4A;
-  --shadow-sm: 0 3px 10px rgba(30, 43, 36, 0.05);
-  --shadow-md: 0 6px 16px rgba(30, 43, 36, 0.07);
-  --shadow-lg: 0 8px 22px rgba(30, 43, 36, 0.10);
-  --radius-md: 14px;
-  --radius-lg: 18px;
-  --radius-xl: 24px;
+  --bg: #FBF8F1;
+  --line: #E4DFD2;
+  --line-strong: #CFCABD;
+  --serif: 'Fraunces', Georgia, 'Times New Roman', serif;
 }
 
 * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -36,17 +28,14 @@ body {
   line-height: 1.6;
 }
 
-h1, h2 { font-weight: 800; letter-spacing: -0.01em; }
-h3 { font-weight: 700; }
+h1, h2, h3 { font-family: var(--serif); font-weight: 600; letter-spacing: -0.01em; }
 
-.container { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
+.container { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
 
 /* NAV */
 nav {
-  background: rgba(244, 247, 241, 0.88);
-  backdrop-filter: saturate(160%) blur(12px);
-  -webkit-backdrop-filter: saturate(160%) blur(12px);
-  border-bottom: 1px solid var(--border);
+  background: var(--bg);
+  border-bottom: 1px solid var(--line);
   padding: 14px 0;
   position: sticky;
   top: 0;
@@ -54,9 +43,9 @@ nav {
 }
 nav .container { display: flex; align-items: center; justify-content: space-between; }
 .nav-logo { display: flex; align-items: center; gap: 10px; text-decoration: none; }
-.nav-logo img { width: 32px; height: 32px; border-radius: 10px; }
-.nav-logo span { font-weight: 800; font-size: 19px; color: var(--primary); }
-.nav-links { display: flex; gap: 30px; align-items: center; }
+.nav-logo img { width: 32px; height: 32px; border-radius: 9px; }
+.nav-logo span { font-family: var(--serif); font-weight: 600; font-size: 21px; color: var(--primary); }
+.nav-links { display: flex; gap: 28px; align-items: center; }
 .nav-links a:not(.btn) {
   text-decoration: none;
   color: var(--text);
@@ -65,239 +54,207 @@ nav .container { display: flex; align-items: center; justify-content: space-betw
   transition: color 0.2s;
 }
 .nav-links a:not(.btn):hover { color: var(--primary); }
-.nav-links .btn { padding: 9px 18px; font-size: 14px; }
+/* The way to the shop is always at hand, drawn with a line: the filled button is the one of each view */
+.nav-links .btn { padding: 7px 16px; font-size: 14px; background: transparent; color: var(--primary-dark); border: 1.5px solid var(--primary); }
+.nav-links .btn:hover { background: var(--primary); color: white; }
 
-/* HERO */
-.hero { padding: 76px 0 56px; text-align: center; }
-.hero h1 { font-size: 52px; line-height: 1.12; margin-bottom: 18px; color: var(--text); }
-.hero h1 span { color: var(--primary); }
-.hero p { font-size: 19px; color: var(--text-muted); max-width: 580px; margin: 0 auto 32px; }
-.hero-buttons { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+/* HERO: the words on one side, the Menu tab of the app on the other */
+.hero { padding: 56px 0 0; border-bottom: 1px solid var(--text); }
+.hero .container { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 56px; align-items: start; }
+.hero-text { padding: 20px 0 56px; }
+.hero h1 { font-size: 58px; line-height: 1.05; letter-spacing: -0.015em; margin-bottom: 20px; }
+.hero h1 span { font-style: italic; color: var(--primary); }
+.hero p { font-size: 19px; color: var(--text-muted); max-width: 520px; margin-bottom: 28px; }
+.hero-buttons { display: flex; gap: 12px 24px; align-items: center; flex-wrap: wrap; }
 
-/* BUTTONS */
+/* BUTTONS: one filled, in the green of the brand; the other is a word with a line under it */
 .btn {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  padding: 14px 28px;
-  border-radius: var(--radius-lg);
+  padding: 14px 24px;
+  border-radius: 10px;
   font-family: inherit;
   font-weight: 800;
   font-size: 16px;
   text-decoration: none;
-  transition: background 0.2s, transform 0.2s, box-shadow 0.2s;
+  transition: background 0.2s, color 0.2s;
   border: none;
   cursor: pointer;
 }
-.btn-primary { background: var(--primary); color: white; box-shadow: var(--shadow-sm); }
-.btn-primary:hover { background: var(--primary-dark); transform: translateY(-1px); box-shadow: var(--shadow-md); }
-.btn-secondary { background: var(--surface); color: var(--primary-dark); box-shadow: var(--shadow-sm); }
-.btn-secondary:hover { transform: translateY(-1px); box-shadow: var(--shadow-md); }
+.btn-primary { background: var(--primary); color: white; }
+.btn-primary:hover { background: var(--primary-dark); }
+.btn-secondary { padding: 14px 0; background: none; color: var(--primary-dark); text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 4px; }
+.btn-secondary:hover { color: var(--primary); }
+.btn-wide { width: 100%; justify-content: center; }
 
 /* HERO TRUST */
 .hero-trust {
-  margin-top: 22px;
+  margin-top: 20px;
   color: var(--text-muted);
   font-size: 14px;
   font-weight: 600;
   display: flex;
-  justify-content: center;
   align-items: center;
-  gap: 12px;
+  gap: 10px;
   flex-wrap: wrap;
 }
 .hero-trust span:first-child { color: var(--accent); font-weight: 800; }
 
-/* FEATURES */
-.features { padding: 60px 0; }
-.features h2 { text-align: center; font-size: 34px; margin-bottom: 12px; }
-.features .subtitle { text-align: center; color: var(--text-muted); margin-bottom: 44px; font-size: 17px; }
-.features-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
-.feature-card {
-  background: var(--surface);
-  border-radius: var(--radius-xl);
-  padding: 26px;
-  box-shadow: var(--shadow-sm);
-  transition: transform 0.2s, box-shadow 0.2s;
+/* THE MENU TAB, drawn here as the app draws it: the day as a list, the name of each dish leading */
+.phone {
+  background: var(--bg);
+  border: 1px solid var(--line-strong);
+  border-bottom: 0;
+  border-radius: 26px 26px 0 0;
+  padding: 26px 20px 0;
+  height: 468px;
+  overflow: hidden;
 }
-.feature-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); }
-/* The mark of each card: a soft tile with a line drawing, taking turns between the two colours of the app */
-.feature-icon {
-  width: 48px;
-  height: 48px;
-  border-radius: var(--radius-md);
-  background: var(--primary-light);
-  color: var(--primary);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  margin-bottom: 16px;
-}
-.feature-icon svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
-.feature-card:nth-child(even) .feature-icon { background: var(--accent-light); color: var(--accent); }
-.feature-card h3 { font-size: 19px; margin-bottom: 8px; }
+.phone-title { font-family: var(--serif); font-weight: 600; font-size: 25px; line-height: 1.15; letter-spacing: -0.01em; }
+.phone-days { display: grid; grid-template-columns: repeat(7, 1fr); margin: 16px -4px 2px; text-align: center; }
+.phone-days div { font-size: 11px; font-weight: 600; color: var(--text-muted); }
+.phone-days b { display: flex; width: 28px; height: 28px; margin: 3px auto 0; align-items: center; justify-content: center; border-radius: 50%; font-size: 14px; font-weight: 700; color: var(--text); }
+.phone-days .on { color: var(--primary); font-weight: 800; }
+.phone-days .on b { background: var(--primary); color: white; }
+.phone-meal { border-top: 1px solid var(--line); padding: 12px 0 11px; }
+.phone-meal div { display: flex; justify-content: space-between; font-size: 12px; font-weight: 600; color: var(--text-muted); }
+.phone-meal div b { font-weight: 800; color: var(--accent); }
+.phone-meal div b.g { color: var(--primary); }
+.phone-meal p { font-family: var(--serif); font-weight: 500; font-size: 18px; line-height: 1.2; color: var(--text); margin: 2px 0 6px; }
+.phone-meal span { font-size: 13px; font-weight: 700; color: var(--text-muted); }
+.phone-meal span:first-of-type { color: var(--primary); text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 3px; margin-right: 18px; }
+
+/* SECTIONS: a title, a line of ink under it, and what it holds */
+section { scroll-margin-top: 70px; }
+.features, .family, .social-proof, .pricing, .faq { padding: 64px 0 0; }
+.features h2, .family h2, .social-proof h2, .pricing h2, .faq h2 { font-size: 36px; line-height: 1.12; margin-bottom: 8px; }
+.subtitle { color: var(--text-muted); font-size: 17px; max-width: 640px; }
+
+/* WHAT IT DOES: a list in two columns */
+.features-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 48px; margin-top: 24px; border-top: 1px solid var(--text); }
+.feature-card { padding: 20px 0 22px; border-bottom: 1px solid var(--line); }
+.feature-card h3 { font-size: 21px; line-height: 1.2; margin-bottom: 6px; }
 .feature-card p { font-size: 15px; color: var(--text-muted); line-height: 1.55; }
-.premium-tag { display: inline-block; margin-left: 6px; padding: 2px 9px; border-radius: 999px; background: var(--primary-light); color: var(--primary-dark); font-size: 12px; font-weight: 800; vertical-align: middle; }
-/* What Premium adds to a part of the app, said at the foot of its card */
-.feature-card p + p { margin-top: 12px; }
-.feature-card .plus { font-size: 14px; }
-.plus .premium-tag { margin-left: 0; margin-right: 4px; }
+/* What Premium adds: its name in the warm colour, no pill */
+.premium-tag { margin-left: 8px; font-family: 'Nunito', sans-serif; font-size: 13px; font-weight: 800; letter-spacing: 0; color: var(--accent); vertical-align: middle; }
+.feature-card p + p { margin-top: 10px; }
+.plus .premium-tag { display: block; margin-left: 0; }
 
-/* FAMILY (and the recipe book, which is laid out the same way) */
-.family { padding: 60px 0; background: var(--surface); }
-.family h2 { text-align: center; font-size: 34px; margin-bottom: 12px; }
-.family .subtitle { text-align: center; color: var(--text-muted); margin-bottom: 40px; font-size: 17px; }
-.family-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; max-width: 880px; margin: 0 auto 40px; }
-.family-card { background: var(--bg); border-radius: var(--radius-xl); padding: 28px; }
-.family-card h3 { font-size: 19px; margin-bottom: 12px; color: var(--primary-dark); }
+/* THE RECIPE BOOK AND THE HOUSE: two columns, each a list with a line between its lines */
+.family-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 48px; margin-top: 12px; }
+.family-card { padding-top: 20px; }
+.family-card h3 { font-size: 21px; line-height: 1.2; padding-bottom: 10px; border-bottom: 1px solid var(--text); }
 .family-card ul { list-style: none; }
-.family-card li { position: relative; padding: 6px 0 6px 24px; font-size: 15px; color: var(--text-muted); line-height: 1.5; }
-.family-card li::before { content: "\2713"; position: absolute; left: 0; color: var(--primary); font-weight: 800; }
-.family-grid:last-child { margin-bottom: 0; }
-/* Two sections of this kind in a row: the second one sits on the ground of the page */
-.family.plain { background: transparent; }
-.family.plain .family-card { background: var(--surface); box-shadow: var(--shadow-sm); }
+.family-card li { padding: 11px 0; font-size: 15px; color: var(--text-muted); line-height: 1.5; border-bottom: 1px solid var(--line); }
 
-/* WHO EATS AT HOME */
-.targets-row { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
-.target-pill {
-  background: var(--surface);
-  border-radius: 999px;
-  padding: 8px 18px 8px 8px;
-  font-size: 15px;
-  font-weight: 700;
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  box-shadow: var(--shadow-sm);
-}
-/* Each one of the house with its face in a round */
-.target-pill span {
-  width: 30px;
-  height: 30px;
-  border-radius: 50%;
-  background: var(--primary-light);
-  font-size: 17px;
-  line-height: 1;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-}
-.target-pill:nth-child(even) span { background: var(--accent-light); }
+/* WHO EATS AT HOME: said in a line */
+.targets-row { display: flex; flex-wrap: wrap; gap: 4px 0; margin-top: 28px; font-family: var(--serif); font-style: italic; font-weight: 600; font-size: 19px; color: var(--primary-dark); }
+.target-pill:not(:last-child)::after { content: "\00B7"; margin: 0 12px; font-style: normal; color: var(--accent); }
 
-/* WHAT IT DOES NOT DO */
-.social-proof { padding: 60px 0; background: var(--surface-alt); }
-.social-proof h2 { text-align: center; font-size: 34px; margin-bottom: 40px; }
-.notice { max-width: 880px; margin: 0 auto; background: var(--surface); border-radius: var(--radius-xl); padding: 26px 28px; box-shadow: var(--shadow-sm); }
-.notice h3 { font-size: 18px; margin-bottom: 8px; }
+/* WHAT IT DOES NOT DO: two notes in the margin */
+.social-proof h2 { margin-bottom: 28px; }
+.notice { max-width: 800px; border-left: 3px solid var(--accent); padding: 2px 0 2px 20px; }
+.notice h3 { font-size: 20px; margin-bottom: 6px; }
 .notice p { font-size: 15px; color: var(--text-muted); line-height: 1.6; }
 .notice p + p { margin-top: 10px; }
-.notice + .notice { margin-top: 16px; }
+.notice + .notice { margin-top: 28px; }
 
 /* PRICING */
-.pricing { padding: 60px 0; background: var(--surface); }
-.pricing h2 { text-align: center; font-size: 34px; margin-bottom: 48px; }
-.pricing-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; max-width: 720px; margin: 0 auto; }
-.pricing-card { background: var(--bg); border-radius: var(--radius-xl); padding: 32px; text-align: center; }
-.pricing-card.featured { background: var(--primary-light); position: relative; box-shadow: var(--shadow-md); }
-.pricing-badge {
-  position: absolute;
-  top: -12px;
-  left: 50%;
-  transform: translateX(-50%);
-  background: var(--primary);
-  color: white;
-  padding: 4px 16px;
-  border-radius: 999px;
-  font-size: 12px;
-  font-weight: 800;
-}
-.pricing-card h3 { font-size: 21px; margin-bottom: 8px; }
-.pricing-price { font-size: 38px; font-weight: 800; color: var(--primary); margin-bottom: 4px; }
-.pricing-period { color: var(--text-muted); font-size: 15px; margin-bottom: 20px; }
-.pricing-features { list-style: none; text-align: left; margin-bottom: 24px; }
-.pricing-features li { position: relative; padding: 6px 0 6px 24px; font-size: 15px; color: var(--text-muted); }
-.pricing-features li::before { content: "\2713"; position: absolute; left: 0; color: var(--primary); font-weight: 800; }
-.pricing-note { max-width: 720px; margin: 24px auto 0; text-align: center; font-size: 14px; color: var(--text-muted); }
+.pricing-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 48px; margin-top: 24px; border-top: 1px solid var(--text); }
+.pricing-card { padding: 24px 0 0; display: flex; flex-direction: column; }
+.pricing-card h3 { font-size: 23px; }
+.pricing-card.featured h3 { color: var(--accent); }
+.pricing-price { font-family: var(--serif); font-weight: 600; font-size: 44px; line-height: 1.15; color: var(--primary); margin-top: 2px; }
+.pricing-period { color: var(--text-muted); font-size: 15px; padding-bottom: 14px; border-bottom: 1px solid var(--line-strong); }
+.pricing-features { list-style: none; margin-bottom: 24px; }
+.pricing-features li { padding: 10px 0; font-size: 15px; color: var(--text-muted); border-bottom: 1px solid var(--line); }
+.pricing-card .btn { margin-top: auto; }
+.pricing-note { max-width: 720px; margin-top: 24px; font-size: 14px; color: var(--text-muted); }
 
 /* FAQ */
-.faq { padding: 60px 0; }
-.faq h2 { text-align: center; font-size: 34px; margin-bottom: 40px; }
-.faq-list { max-width: 780px; margin: 0 auto; }
-.faq details { background: var(--surface); border-radius: var(--radius-lg); padding: 0 22px; margin-bottom: 12px; box-shadow: var(--shadow-sm); }
-.faq summary { cursor: pointer; padding: 18px 0; font-weight: 700; font-size: 16px; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+.faq-list { max-width: 800px; margin-top: 24px; border-top: 1px solid var(--text); }
+.faq details { border-bottom: 1px solid var(--line); }
+.faq summary { cursor: pointer; padding: 16px 0; font-family: var(--serif); font-weight: 500; font-size: 19px; line-height: 1.25; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 16px; }
 .faq summary::-webkit-details-marker { display: none; }
-.faq summary::after { content: "+"; color: var(--primary); font-size: 24px; font-weight: 700; line-height: 1; }
+.faq summary::after { content: "+"; font-family: 'Nunito', sans-serif; color: var(--primary); font-size: 24px; font-weight: 700; line-height: 1; }
 .faq details[open] summary::after { content: "\2212"; }
-.faq details p { padding: 0 0 18px; font-size: 15px; color: var(--text-muted); line-height: 1.6; }
+.faq details p { padding: 0 0 18px; font-size: 15px; color: var(--text-muted); line-height: 1.6; max-width: 720px; }
 .faq a { color: var(--primary-dark); font-weight: 700; }
 /* The last word of the page */
-.closing { text-align: center; margin-top: 48px; }
-.closing p { font-size: 22px; font-weight: 800; margin-bottom: 16px; }
+.closing { margin-top: 56px; }
+.closing p { font-family: var(--serif); font-weight: 600; font-size: 30px; line-height: 1.15; margin-bottom: 18px; }
 .faq .closing a { color: white; }
 
 /* WHO IS BEHIND IT */
-.about { padding: 0 0 60px; }
-.about-card { max-width: 780px; margin: 0 auto; background: var(--surface); border-radius: var(--radius-xl); padding: 26px 28px; box-shadow: var(--shadow-sm); display: flex; gap: 18px; align-items: flex-start; }
-.about-face { flex: none; width: 52px; height: 52px; border-radius: 50%; background: var(--primary); color: white; font-size: 22px; font-weight: 800; display: flex; align-items: center; justify-content: center; }
-.about-face svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
-.about-card h3 { font-size: 18px; margin-bottom: 6px; }
+.about { padding: 64px 0 24px; }
+.about .container { max-width: 848px; margin-left: max(0px, calc((100% - 1040px) / 2)); }
+.about-card { padding: 22px 0; border-top: 1px solid var(--line-strong); display: flex; gap: 18px; align-items: flex-start; }
+.about-card h3 { font-size: 20px; margin-bottom: 4px; }
 .about-card p { font-size: 15px; color: var(--text-muted); line-height: 1.6; }
 .about-card a { color: var(--primary-dark); font-weight: 700; }
-.about-card + .about-card { margin-top: 16px; }
-.about-photo { flex: none; width: 64px; height: 64px; border-radius: 50%; object-fit: cover; box-shadow: var(--shadow-sm); }
+.about-photo { flex: none; width: 64px; height: 64px; border-radius: 50%; object-fit: cover; }
 
-/* SOCIAL ACCOUNTS: pills with their name in Tupi's card, round icons in the footer of every page */
-.social-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
-.social-links a { display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 8px 16px; border-radius: 999px; background: var(--primary-light); color: var(--primary-dark); font-size: 14px; font-weight: 800; text-decoration: none; transition: transform 0.15s ease, box-shadow 0.15s ease; }
-.social-links a:hover { transform: translateY(-1px); box-shadow: var(--shadow-sm); }
+/* SOCIAL ACCOUNTS: their names with a line under them in Tupi's block, their marks alone in the footer */
+.social-links { display: flex; flex-wrap: wrap; gap: 4px 22px; margin-top: 10px; }
+.social-links a { display: inline-flex; align-items: center; gap: 7px; min-height: 40px; font-size: 15px; font-weight: 800; text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 4px; }
+.social-links a:hover { color: var(--primary); }
 .social-links svg, .footer-social svg { flex: none; width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
-.social-links a:focus-visible, .footer-social a:focus-visible { border-radius: 999px; }
 
 /* FOOTER */
-footer { padding: 40px 0; text-align: center; color: var(--text-muted); font-size: 14px; }
+footer { margin-top: 40px; padding: 28px 0 40px; border-top: 1px solid var(--line); text-align: center; color: var(--text-muted); font-size: 14px; }
 footer a { color: var(--primary-dark); font-weight: 700; text-decoration: none; }
 footer a:hover { text-decoration: underline; }
 .footer-links { display: flex; justify-content: center; gap: 24px; margin-bottom: 16px; }
-.footer-social { display: flex; justify-content: center; gap: 12px; margin-bottom: 18px; }
-.footer-social a { width: 44px; height: 44px; border-radius: 50%; background: var(--surface); box-shadow: var(--shadow-sm); display: inline-flex; align-items: center; justify-content: center; transition: transform 0.15s ease, box-shadow 0.15s ease; }
-.footer-social a:hover { transform: translateY(-1px); box-shadow: var(--shadow-md); text-decoration: none; }
-.footer-social svg { width: 20px; height: 20px; }
+.footer-social { display: flex; justify-content: center; gap: 8px; margin-bottom: 14px; }
+.footer-social a { width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; }
+.footer-social a:hover { color: var(--primary); }
+.footer-social svg { width: 22px; height: 22px; }
 
 /* LEGAL PAGES */
 .legal { padding: 60px 0; max-width: 800px; margin: 0 auto; }
-.legal h1 { font-size: 34px; margin-bottom: 8px; }
+.legal h1 { font-size: 38px; line-height: 1.12; margin-bottom: 8px; }
 .legal .date { color: var(--text-muted); font-size: 15px; margin-bottom: 32px; }
-.legal h2 { font-size: 21px; margin: 28px 0 12px; color: var(--primary-dark); }
+.legal h2 { font-size: 23px; line-height: 1.2; margin: 32px 0 12px; padding-bottom: 8px; border-bottom: 1px solid var(--line-strong); }
 .legal p, .legal li { font-size: 16px; color: var(--text-muted); margin-bottom: 12px; }
 .legal ul, .legal ol { padding-left: 20px; }
-.legal h3 { font-size: 17px; margin: 20px 0 8px; color: var(--text); }
+.legal h3 { font-size: 19px; margin: 20px 0 8px; color: var(--text); }
 .legal a { color: var(--primary-dark); font-weight: 700; }
 .legal table { width: 100%; border-collapse: collapse; margin: 8px 0 16px; font-size: 15px; }
-.legal th, .legal td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--border); color: var(--text-muted); }
-.legal th { color: var(--text); font-weight: 700; }
+.legal th, .legal td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--line); color: var(--text-muted); }
+.legal th { color: var(--text); font-weight: 700; border-bottom-color: var(--text); }
 .legal .table-wrap { overflow-x: auto; }
 
 /* Keyboard focus is always visible */
-a:focus-visible, summary:focus-visible, .btn:focus-visible { outline: 3px solid rgba(20, 120, 90, 0.45); outline-offset: 2px; border-radius: 10px; }
+a:focus-visible, summary:focus-visible, .btn:focus-visible { outline: 3px solid var(--primary); outline-offset: 2px; border-radius: 6px; }
 
 /* RESPONSIVE */
 @media (max-width: 900px) {
-  .features-grid { grid-template-columns: repeat(2, 1fr); }
+  .hero .container { grid-template-columns: minmax(0, 1fr) 280px; gap: 32px; }
+  .hero h1 { font-size: 46px; }
+  .nav-links { gap: 20px; }
 }
 @media (max-width: 768px) {
-  .hero { padding: 52px 0 40px; }
-  .hero h1 { font-size: 36px; }
+  .hero { padding-top: 28px; }
+  .hero .container { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .hero-text { padding: 12px 0 36px; }
+  .hero h1 { font-size: 40px; }
   .hero p { font-size: 17px; }
   .hero-trust { font-size: 13px; gap: 8px; }
-  .features h2, .family h2, .social-proof h2, .pricing h2, .faq h2 { font-size: 27px; }
-  .features-grid { grid-template-columns: 1fr; }
-  .family-grid { grid-template-columns: 1fr; }
-  .pricing-grid { grid-template-columns: 1fr; }
+  .phone { max-width: 340px; width: 100%; margin: 0 auto; height: 372px; }
+  .features, .family, .social-proof, .pricing, .faq { padding-top: 48px; }
+  .features h2, .family h2, .social-proof h2, .pricing h2, .faq h2 { font-size: 29px; }
+  .features-grid, .family-grid, .pricing-grid { grid-template-columns: minmax(0, 1fr); }
+  .family-card + .family-card, .pricing-card + .pricing-card { margin-top: 20px; }
+  .pricing-grid { border-top: 0; margin-top: 4px; }
+  .pricing-card { border-top: 1px solid var(--text); }
+  .targets-row { font-size: 17px; }
+  .closing p { font-size: 25px; }
+  .legal h1 { font-size: 31px; }
+  .about { padding-top: 48px; }
   .footer-links { flex-wrap: wrap; gap: 12px 20px; }
   .nav-links a:not(.btn) { display: none; }
   .nav-links { gap: 0; }
-  .about-card { flex-direction: column; }
 }
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; }
