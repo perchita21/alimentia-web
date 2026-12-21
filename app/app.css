@@ -88,6 +88,14 @@ table.week td.gone .dish { text-decoration: line-through; text-decoration-color:
 .aisle .item.got span { text-decoration: line-through; text-decoration-thickness: 1px; color: var(--ink-3); }
 .aisle .item.got i { color: var(--ink-3); }
 .acts .count { margin: 0; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+/* the log: the dishes of today to mark as eaten, and the line to note something else */
+.aisle.eaten { margin-top: 2px; border-top: 1px solid var(--ink); }
+.aisle.eaten .item b { font-weight: 700; margin-right: 6px; }
+.aisle.eaten .item input:disabled { opacity: 0.55; }
+#f-note { margin-top: 30px; }
+.note-row { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr) minmax(0, 3fr); gap: 14px; margin-top: 6px; }
+@media (max-width: 520px) { .note-row { grid-template-columns: minmax(0, 1fr); } }
+.rows > li .link { font-size: 13px; }
 .aisle .item i, .rows i { font-style: normal; color: var(--ink-2); font-variant-numeric: tabular-nums; white-space: nowrap; }
 
 .two { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 44px; margin-top: 16px; }
