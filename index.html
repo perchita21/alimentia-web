@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>Alimentia · El menú semanal de tu casa, con recetas y lista de la compra</title>
   <meta name="description" content="El menú de la semana con los platos de todos los días de tu país para toda la familia, cada receta paso a paso, la lista de la compra hecha y tu propio recetario. Tiene en cuenta alergias, celiaquía y embarazo.">
   <link rel="canonical" href="https://alimentia.es/">
@@ -11,209 +11,260 @@
   <meta property="og:title" content="Alimentia · El menú semanal de tu casa">
   <meta property="og:description" content="El menú de la semana con los platos de todos los días de tu país, las recetas paso a paso, la lista de la compra y tu propio recetario.">
   <meta property="og:image" content="https://alimentia.es/img/icon.png">
-  <meta name="theme-color" content="#14785A">
-  <link rel="stylesheet" href="css/style.css">
+  <meta name="theme-color" content="#0E4A38">
+  <script>document.documentElement.className = 'js';</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Nunito:wght@600;700;800&display=swap">
+  <link rel="preload" as="image" href="img/app/menu.webp" type="image/webp">
+  <link rel="stylesheet" href="css/portada.css">
   <link rel="icon" href="img/icon.png">
 </head>
 <body>
 
-  <nav>
-    <div class="container">
-      <a href="/" class="nav-logo">
-        <img src="img/icon.png" alt="" width="32" height="32">
-        <span>Alimentia</span>
-      </a>
-      <div class="nav-links">
-        <a href="#funciones">Qué hace</a>
-        <a href="#recetario">Tu recetario</a>
-        <a href="#familia">Toda la casa</a>
+  <a class="skip" href="#semana">Ir al contenido</a>
+
+  <header class="bar" id="bar">
+    <div class="in">
+      <a class="brand" href="/">Alimentia</a>
+      <nav aria-label="Secciones">
+        <a href="#semana">Una semana</a>
+        <a href="#paises">Tu país</a>
+        <a href="#funciones">Qué más hace</a>
         <a href="#precios">Precios</a>
         <a href="#preguntas">Preguntas</a>
-        <a href="https://play.google.com/store/apps/details?id=com.alimentia.app" class="btn btn-primary">Google Play</a>
-      </div>
+      </nav>
+      <a class="get" href="https://play.google.com/store/apps/details?id=com.alimentia.app">Google Play</a>
     </div>
-  </nav>
+  </header>
 
   <main>
 
-  <section class="hero">
-    <div class="container">
-      <div class="hero-text">
-      <h1>¿Y esta semana <span>qué comemos</span>?</h1>
-      <p>Alimentia te ayuda a pensar el menú de la semana con los platos de todos los días de tu país, cada uno con su receta. Te hace la lista de la compra y tiene tu propio recetario: tus recetas entran también en el menú.</p>
-      <div class="hero-buttons">
-        <a href="https://play.google.com/store/apps/details?id=com.alimentia.app" class="btn btn-primary">Descargar en Google Play</a>
-        <a href="#funciones" class="btn btn-secondary">Ver qué hace</a>
-      </div>
-      <div class="hero-trust">
-        <span>Se usa gratis</span>
-        <span>&bull;</span>
-        <span>Sin permanencia</span>
-        <span>&bull;</span>
-        <span>Para Android</span>
-      </div>
-      </div>
-      <div class="phone" role="img" aria-label="La pestaña Menú de la app: las comidas de hoy, cada una con su receta">
-        <div class="phone-title">¿Qué comemos hoy?</div>
-        <div class="phone-days">
-          <div class="on">Hoy<b>14</b></div><div>Mar<b>15</b></div><div>Mié<b>16</b></div><div>Jue<b>17</b></div><div>Vie<b>18</b></div><div>Sáb<b>19</b></div><div>Dom<b>20</b></div>
+  <section class="cover" id="top">
+    <div class="in">
+      <div>
+        <p class="kicker">El menú semanal de tu casa</p>
+        <h1>¿Y esta semana <em>qué comemos?</em></h1>
+        <p class="say">Alimentia te deja la semana pensada con los platos de todos los días de tu país, cada uno con su receta, y la compra apuntada. Tú cambias lo que quieras.</p>
+        <div class="cta">
+          <a class="play" href="https://play.google.com/store/apps/details?id=com.alimentia.app">Descargar en Google Play</a>
+          <a class="down" href="#semana">Ver cómo es una semana</a>
         </div>
-        <div class="phone-meal"><div><b>Desayuno</b>10 minutos</div><p>Bocadillo de tortilla francesa</p><span>Ver la receta</span><span>Cambiar</span></div>
-        <div class="phone-meal"><div><b class="g">Comida</b>45 minutos</div><p>Lentejas con arroz</p><span>Ver la receta</span><span>Cambiar</span></div>
-        <div class="phone-meal"><div><b>Merienda</b>2 minutos</div><p>Palmera de hojaldre</p><span>Ver la receta</span><span>Cambiar</span></div>
-        <div class="phone-meal"><div><b class="g">Cena</b>25 minutos</div><p>Brócoli con patata y refrito de ajo</p><span>Ver la receta</span><span>Cambiar</span></div>
+        <ul class="facts"><li>Se usa gratis</li><li>Sin permanencia</li><li>Para Android</li><li>En España y cinco países de Latinoamérica</li></ul>
+      </div>
+      <div class="stage" id="stage">
+        <div class="phone"><img src="img/app/menu.webp" width="564" height="1204" fetchpriority="high" alt="La pestaña Menú de la app: las comidas de hoy de una casa de tres personas, con el plato del bebé bajo cada una"></div>
       </div>
     </div>
   </section>
 
-  <section class="features" id="funciones">
-    <div class="container">
-      <h2>Para no pensar cada día qué se come en casa</h2>
-      <p class="subtitle">La app propone, tú cambias lo que quieras y la semana queda hecha</p>
-      <div class="features-grid">
-        <div class="feature-card">
-          <h3>El menú de la semana</h3>
-          <p>Desayuno, comida, merienda y cena de lunes a domingo, con platos como unas lentejas con chorizo, una merluza en salsa verde o una tortilla de patatas. Reparte legumbres, pescado, carne, huevos y verdura, tira de lo que es de temporada y no te repite lo de la semana pasada.</p>
-          <p class="plus"><span class="premium-tag">Premium</span> Le pides la semana con tus palabras («más pescado y cenas rápidas») y guardas hasta 12 semanas para repetirlas. Gratis se guarda una.</p>
+  <section class="week" id="semana">
+    <div class="in">
+      <h2>Una semana con Alimentia, de domingo a sábado</h2>
+      <p>Baja y la ves pasar. Las pantallas son de la app, con una casa de tres.</p>
+      <div class="story">
+        <div class="steps" id="steps">
+          <div class="rail" aria-hidden="true"><i id="fill"></i></div>
+
+          <article class="step on">
+            <p class="day">Domingo por la noche</p>
+            <h3>El menú de la semana ya está hecho</h3>
+            <p>Has dicho quiénes coméis en casa y qué no puede o no quiere comer cada uno. La app propone desayuno, comida, merienda y cena de lunes a domingo, sin repetir lo de la semana pasada.</p>
+            <p class="small">¿Hoy no apetece? Cambias el plato por otro parecido, lo pasas a otro día o marcas que coméis fuera.</p>
+            <div class="phone shot"><img src="img/app/menu.webp" width="564" height="1204" loading="lazy" alt="La app, en el menú del día"></div>
+          </article>
+
+          <article class="step">
+            <p class="day">Lunes</p>
+            <h3>Un menú para todos, y a cada uno su plato</h3>
+            <p>El bebé tiene su puré, con las cantidades de su ración. Quien no come carne ni pescado tiene otro plato solo los días que lo necesita. Y quien lo prefiera, su propio menú.</p>
+            <p class="small">Si alguien tiene una alergia, el menú deja fuera las recetas que llevan ese alimento. Las etiquetas hay que leerlas siempre.</p>
+            <div class="phone shot"><img src="img/app/peque.webp" width="564" height="1204" loading="lazy" alt="La app, con el menú del más pequeño de la casa"></div>
+          </article>
+
+          <article class="step">
+            <p class="day">Martes, camino del súper</p>
+            <h3>La compra sale del menú</h3>
+            <p>Compras lo que vas a cocinar y en la cantidad que toca. Viene ordenada por secciones, y lo que ya tienes en casa lo marcas y desaparece.</p>
+            <p class="small">Se la mandas por mensaje a quien le toque ir, o la compartís entre dos móviles.</p>
+            <div class="phone shot"><img src="img/app/compra.webp" width="564" height="1204" loading="lazy" alt="La app, en la lista de la compra"></div>
+          </article>
+
+          <article class="step">
+            <p class="day">Jueves, a las ocho</p>
+            <h3>Cocinas con la receta delante</h3>
+            <p>Más de 700 recetas con sus pasos, que vas marcando mientras cocinas. Están las de toda la casa y las pensadas para bebés, niños, embarazo o personas mayores. Las cantidades vienen calculadas para los que sois.</p>
+            <p class="small">Y si no sabes qué hacer con lo que queda en la nevera, se lo dices y te propone algo.</p>
+            <div class="phone shot"><img src="img/app/plato.webp" width="564" height="1204" loading="lazy" alt="La app, en la receta de un plato"></div>
+          </article>
+
+          <article class="step">
+            <p class="day">Sábado</p>
+            <h3>Las recetas de tu casa entran en el menú</h3>
+            <p>Guardas hasta 100 recetas vuestras, escritas como las hacéis. Dices para quién son y salen en el menú y en la compra, como las demás.</p>
+            <p class="small">¿La tienes en un papel? Le haces una foto y la app te la deja escrita para que la repases: tres al mes. <b>Premium:</b> también desde un enlace o un texto.</p>
+            <div class="phone shot"><img src="img/app/recetas.webp" width="564" height="1204" loading="lazy" alt="La app, en el recetario de la casa"></div>
+          </article>
         </div>
-        <div class="feature-card">
-          <h3>Cada plato, con su receta</h3>
-          <p>Más de 700 recetas con sus pasos, que vas marcando mientras cocinas. Están las de toda la casa y las pensadas para bebés, niños, embarazo o personas mayores. Las cantidades vienen calculadas para los que sois.</p>
+
+        <div class="pin" aria-hidden="true">
+          <div class="phone" id="screen">
+            <img class="on" src="img/app/menu.webp" width="564" height="1204" alt="">
+            <img src="img/app/peque.webp" width="564" height="1204" loading="lazy" alt="">
+            <img src="img/app/compra.webp" width="564" height="1204" loading="lazy" alt="">
+            <img src="img/app/plato.webp" width="564" height="1204" loading="lazy" alt="">
+            <img src="img/app/recetas.webp" width="564" height="1204" loading="lazy" alt="">
+          </div>
         </div>
-        <div class="feature-card">
-          <h3>La cocina de tu país</h3>
-          <p>Al empezar dices dónde vives: España, Perú, Argentina, México, Colombia o Chile. El menú sale con lo que se come allí un día cualquiera, sea un cocido, un lomo saltado, unas milanesas con puré, una tinga de pollo, un ajiaco o un pastel de choclo. Y cada alimento, con el nombre que le dais en casa: aguacate o palta, judías, frijoles o porotos.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="lands" id="paises">
+    <div class="in">
+      <h2>Lo que se come en tu país <em>un día cualquiera</em></h2>
+      <p>Al empezar dices dónde vives: España, Perú, Argentina, México, Colombia o Chile. El menú sale con los platos de allí, escritos como se dicen allí: aguacate o palta, judías, frijoles o porotos.</p>
+    </div>
+    <div class="belt" id="belt">
+      <div class="row">
+        <span><b>España</b>Lentejas con chorizo</span>
+        <span><b>Perú</b>Lomo saltado</span>
+        <span><b>Argentina</b>Milanesas con puré</span>
+        <span><b>México</b>Tinga de pollo</span>
+        <span><b>España</b>Merluza en salsa verde</span>
+        <span><b>Perú</b>Ají de gallina</span>
+        <span><b>España</b>Tortilla de patatas</span>
+      </div>
+      <div class="row back">
+        <span><b>Colombia</b>Ajiaco santafereño</span>
+        <span><b>Chile</b>Pastel de choclo</span>
+        <span><b>México</b>Enfrijoladas</span>
+        <span><b>Argentina</b>Guiso de lentejas</span>
+        <span><b>Colombia</b>Sancocho de pollo</span>
+        <span><b>Chile</b>Cazuela de vacuno</span>
+        <span><b>España</b>Cocido madrileño</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="also" id="funciones">
+    <div class="in">
+      <h2>Y lo demás del día a día</h2>
+      <p class="lede">La app propone, tú cambias lo que quieras y la semana queda hecha.</p>
+      <div class="grid">
+        <div>
+          <h3>Una semana bien repartida</h3>
+          <p>Con platos como unas lentejas con chorizo, una merluza en salsa verde o una tortilla de patatas. Reparte legumbres, pescado, carne, huevos y verdura, tira de lo que es de temporada y no te repite lo de la semana pasada.</p>
+          <p class="plus"><span class="tag">Premium</span> Le pides la semana con tus palabras («más pescado y cenas rápidas») y guardas hasta 12 semanas para repetirlas. Gratis se guarda una.</p>
         </div>
-        <div class="feature-card">
-          <h3>La compra, ya apuntada</h3>
-          <p>La lista sale del menú, así que compras lo que vas a cocinar y en la cantidad que toca. Viene ordenada por secciones del súper, y lo que ya tienes en la despensa lo marcas y desaparece.</p>
-          <p class="plus"><span class="premium-tag">Premium</span> La compra de varias semanas de una vez.</p>
-        </div>
-        <div class="feature-card">
+        <div>
           <h3>¿Qué tengo en la nevera?</h3>
           <p>Le dices lo que te queda por casa y te propone qué cocinar hoy con eso.</p>
         </div>
-        <div class="feature-card">
-          <h3>¿Hoy no apetece?</h3>
+        <div>
+          <h3>El menú va aprendiendo</h3>
           <p>Cambias el plato por otro parecido, lo pasas a otro día o marcas que esa comida la hacéis fuera. Y con un «me gusta» o un «no me gusta», el menú va aprendiendo lo que funciona en tu casa.</p>
         </div>
-        <div class="feature-card">
-          <h3>A cada uno, su plato</h3>
-          <p>En casa no todos comen lo mismo. Si alguien no come carne ni pescado, los días que el plato de casa no le vale tiene otro, lo más parecido posible. Y quien lo prefiera puede tener su propio menú.</p>
-        </div>
-        <div class="feature-card">
+        <div>
           <h3>En la puerta de la nevera</h3>
           <p>El menú de la semana sale en una hoja para imprimir y colgar, o en un mensaje para el grupo de la familia. La lista de la compra también se manda, a quien le toque ir. Para que dejen de preguntarte qué hay de cenar.</p>
         </div>
-        <div class="feature-card">
-          <h3>Menú del cole <span class="premium-tag">Premium</span></h3>
+        <div>
+          <h3>Menú del cole <span class="tag">Premium</span></h3>
           <p>Le haces una foto al menú del comedor, o subes el PDF que manda el cole, y dices qué hijo come allí. La app lo lee con IA, tú repasas lo que ha entendido y sus cenas se eligen para no repetir lo del mediodía. Vale también para la guardería.</p>
         </div>
-        <div class="feature-card">
-          <h3>Plan del mes <span class="premium-tag">Premium</span></h3>
+        <div>
+          <h3>Plan del mes <span class="tag">Premium</span></h3>
           <p>Cuatro semanas a la vista. Dejas pensadas las que vienen, cada lunes tienes el menú esperando y, si te apañas mejor así, haces la compra de varias semanas de una vez.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="family" id="recetario">
-    <div class="container">
-      <h2>Y las recetas de tu casa, también</h2>
-      <p class="subtitle">Los platos que ya hacéis, guardados en un sitio y dentro del menú</p>
-      <div class="family-grid">
-        <div class="family-card">
-          <h3>Gratis, hasta 100 recetas</h3>
-          <ul>
-            <li>Apuntas el plato como lo hacéis en casa: los ingredientes con las cantidades de toda la olla, para cuántos sale y, si quieres, los pasos.</li>
-            <li>Dices para quién es, toda la casa o solo el menú de alguien, y entra en la rueda de ese menú y en la lista de la compra.</li>
-            <li>También lo puedes poner tú el día que quieras.</li>
-            <li>¿En casa se desayuna o se merienda siempre lo mismo? Déjalo fijo: sale todos los días en el menú y en la compra. Cada uno con lo suyo: la papilla del bebé, la leche con magdalenas de mamá. Y si un día os apetece otra cosa, se cambia.</li>
-            <li>¿La tienes en un papel o en un libro? Le haces una foto, o subes una captura, y la IA te la deja escrita para que la repases. Tres al mes.</li>
-            <li>Y a cada receta le puedes poner la foto de vuestro plato.</li>
-            <li>Se abre como cualquier otra receta, para cocinar siguiéndola. Si cambias cuántos sois, las cantidades se ajustan. Y se la mandas por mensaje a quien te la pida.</li>
-            <li>Si en casa se evita algún alimento, la app marca lo que reconoce por los ingredientes y te pide confirmar que la receta no lo lleva antes de meterla en ese menú. Estas recetas solo las has revisado tú.</li>
-            <li>Se guardan con tu cuenta y solo las ves tú.</li>
-          </ul>
-        </div>
-        <div class="family-card">
-          <h3>Con Premium, también de un enlace o de un texto, o escrita para ti</h3>
-          <ul>
-            <li>Pegas el enlace de una web de recetas, o el texto de una receta, y la IA te la deja escrita con sus ingredientes, sus cantidades y sus pasos.</li>
-            <li>Y si no la tienes en ningún sitio, le dices qué te apetece («una cena rápida con calabaza y pollo») y te la escribe. Solo escribe recetas de cocina: ni consejos de salud ni platos para bebés.</li>
-            <li>Tú la repasas antes de guardarla: compruebas los ingredientes, dices para quién es y marcas lo que lleva.</li>
-            <li>Las redes sociales no dejan leer sus publicaciones desde fuera. De ahí, copia el texto de la descripción o sube una captura.</li>
-            <li>Hasta 10 recetas cada 24 horas, entre las que traes (por enlace, por texto o por foto) y las que te escribe.</li>
-          </ul>
-        </div>
-      </div>
+  <section class="deep" id="detalle">
+    <div class="in">
+      <h2>Con todo detalle</h2>
+      <p class="lede">Por si quieres saber exactamente qué hace antes de descargarla.</p>
+
+      <details id="recetario">
+        <summary>Vuestro recetario: gratis, hasta 100 recetas</summary>
+        <ul>
+          <li>Apuntas el plato como lo hacéis en casa: los ingredientes con las cantidades de toda la olla, para cuántos sale y, si quieres, los pasos.</li>
+          <li>Dices para quién es, toda la casa o solo el menú de alguien, y entra en la rueda de ese menú y en la lista de la compra.</li>
+          <li>También lo puedes poner tú el día que quieras.</li>
+          <li>¿En casa se desayuna o se merienda siempre lo mismo? Déjalo fijo: sale todos los días en el menú y en la compra. Cada uno con lo suyo: la papilla del bebé, la leche con magdalenas de mamá. Y si un día os apetece otra cosa, se cambia.</li>
+          <li>¿La tienes en un papel o en un libro? Le haces una foto, o subes una captura, y la IA te la deja escrita para que la repases. Tres al mes.</li>
+          <li>Y a cada receta le puedes poner la foto de vuestro plato.</li>
+          <li>Se abre como cualquier otra receta, para cocinar siguiéndola. Si cambias cuántos sois, las cantidades se ajustan. Y se la mandas por mensaje a quien te la pida.</li>
+          <li>Si en casa se evita algún alimento, la app marca lo que reconoce por los ingredientes y te pide confirmar que la receta no lo lleva antes de meterla en ese menú. Estas recetas solo las has revisado tú.</li>
+          <li>Se guardan con tu cuenta y solo las ves tú.</li>
+        </ul>
+      </details>
+
+      <details>
+        <summary>El recetario con Premium: de un enlace, de un texto o escrita para ti</summary>
+        <ul>
+          <li>Pegas el enlace de una web de recetas, o el texto de una receta, y la IA te la deja escrita con sus ingredientes, sus cantidades y sus pasos.</li>
+          <li>Y si no la tienes en ningún sitio, le dices qué te apetece («una cena rápida con calabaza y pollo») y te la escribe. Solo escribe recetas de cocina: ni consejos de salud ni platos para bebés.</li>
+          <li>Tú la repasas antes de guardarla: compruebas los ingredientes, dices para quién es y marcas lo que lleva.</li>
+          <li>Las redes sociales no dejan leer sus publicaciones desde fuera. De ahí, copia el texto de la descripción o sube una captura.</li>
+          <li>Hasta 10 recetas cada 24 horas, entre las que traes (por enlace, por texto o por foto) y las que te escribe.</li>
+        </ul>
+      </details>
+
+      <details id="familia">
+        <summary>Un menú para toda la casa: una sola mesa</summary>
+        <ul>
+          <li>Un menú para todos y a cada uno su ración: no se le pone lo mismo a un niño de seis años que a un adulto.</li>
+          <li>Cada persona elige cómo come: el menú de casa, el de casa con otro plato los días que el de todos no encaja con lo que come, o un menú propio.</li>
+          <li>Si alguno de los que comen el menú de casa tiene una alergia o es celíaco, ese menú deja fuera las recetas que llevan ese alimento como ingrediente. Lo mismo con lo desaconsejado en el embarazo. Quien tiene menú propio, en el suyo.</li>
+          <li>No sabe qué marcas compras ni si un producto lleva trazas. Las etiquetas hay que leerlas siempre, y cada receta te recuerda cuáles mirar.</li>
+          <li>Y lo que alguien no quiere ver en el menú se escribe con su nombre («maíz», «pimiento»): no sale ningún plato que lo lleve entre sus ingredientes. Si es una alergia, mejor márcala como alergia: así se quitan también los platos que la llevan sin nombrarla.</li>
+          <li>Si hay niños, pone más a menudo los platos que suelen gustarles.</li>
+          <li>Los bebés y los peques de hasta 3 años tienen siempre su propio menú, con recetas para su edad.</li>
+          <li>¿Cada uno con su móvil? Comparte con un código solo la lista, o el menú y la lista: lo que cambia uno lo ve el otro al momento, y lo que metéis en el carro también.</li>
+        </ul>
+        <p class="who">Para adultos, deportistas, embarazo, mayores, niños, peques y bebés.</p>
+      </details>
+
+      <details>
+        <summary>Empezar son tres preguntas</summary>
+        <ul>
+          <li>Quiénes coméis en casa. De cada uno basta el nombre y, si es un niño, la edad.</li>
+          <li>Si alguien no puede o no quiere comer algo.</li>
+          <li>Cuántas comidas hacéis al día.</li>
+          <li>No pide peso ni altura. Cada persona tiene las calorías recomendadas para su edad, y si alguien come menos o más se cambia en un momento.</li>
+          <li>Gratis caben hasta 7 personas además de ti. Con Premium, las que seáis.</li>
+        </ul>
+      </details>
     </div>
   </section>
 
-  <section class="family" id="familia">
-    <div class="container">
-      <h2>Un menú para toda la casa</h2>
-      <p class="subtitle">El mismo menú para todos, cada uno con su ración y teniendo en cuenta lo que alguien no puede comer</p>
-      <div class="family-grid">
-        <div class="family-card">
-          <h3>Una sola mesa</h3>
-          <ul>
-            <li>Un menú para todos y a cada uno su ración: no se le pone lo mismo a un niño de seis años que a un adulto.</li>
-            <li>Cada persona elige cómo come: el menú de casa, el de casa con otro plato los días que el de todos no encaja con lo que come, o un menú propio.</li>
-            <li>Si alguno de los que comen el menú de casa tiene una alergia o es celíaco, ese menú deja fuera las recetas que llevan ese alimento como ingrediente. Lo mismo con lo desaconsejado en el embarazo. Quien tiene menú propio, en el suyo.</li>
-            <li>No sabe qué marcas compras ni si un producto lleva trazas. Las etiquetas hay que leerlas siempre, y cada receta te recuerda cuáles mirar.</li>
-            <li>Y lo que alguien no quiere ver en el menú se escribe con su nombre («maíz», «pimiento»): no sale ningún plato que lo lleve entre sus ingredientes. Si es una alergia, mejor márcala como alergia: así se quitan también los platos que la llevan sin nombrarla.</li>
-            <li>Si hay niños, pone más a menudo los platos que suelen gustarles.</li>
-            <li>Los bebés y los peques de hasta 3 años tienen siempre su propio menú, con recetas para su edad.</li>
-            <li>¿Cada uno con su móvil? Comparte con un código solo la lista, o el menú y la lista: lo que cambia uno lo ve el otro al momento, y lo que metéis en el carro también.</li>
-          </ul>
-        </div>
-        <div class="family-card">
-          <h3>Empezar son tres preguntas</h3>
-          <ul>
-            <li>Quiénes coméis en casa. De cada uno basta el nombre y, si es un niño, la edad.</li>
-            <li>Si alguien no puede o no quiere comer algo.</li>
-            <li>Cuántas comidas hacéis al día.</li>
-            <li>No pide peso ni altura. Cada persona tiene las calorías recomendadas para su edad, y si alguien come menos o más se cambia en un momento.</li>
-            <li>Gratis caben hasta 7 personas además de ti. Con Premium, las que seáis.</li>
-          </ul>
-        </div>
-      </div>
-      <div class="targets-row">
-        <div class="target-pill">Adultos</div>
-        <div class="target-pill">Deportistas</div>
-        <div class="target-pill">Embarazo</div>
-        <div class="target-pill">Mayores</div>
-        <div class="target-pill">Niños</div>
-        <div class="target-pill">Peques</div>
-        <div class="target-pill">Bebés</div>
-      </div>
-    </div>
-  </section>
-
-  <section class="social-proof">
-    <div class="container">
+  <section class="plain">
+    <div class="in">
       <h2>Lo que Alimentia no hace</h2>
-      <div class="notice">
-        <h3>No es un médico ni un nutricionista</h3>
-        <p>Alimentia sirve para organizar las comidas de una casa y dar ideas. No diagnostica ni trata nada, y no sustituye a un médico ni a un dietista-nutricionista. No planifica menos calorías de las que consideramos seguras sin supervisión, ni pérdida de peso para menores de 18 años o personas con bajo peso. Si estás embarazada, tienes una enfermedad o una alergia grave, o se trata de la comida de un bebé, consúltalo con un profesional.</p>
-      </div>
-      <div class="notice">
-        <h3>Con alergias, las etiquetas se leen siempre</h3>
-        <p>Alimentia tiene en cuenta siete alérgenos: gluten, leche, huevo, frutos secos y cacahuete, pescado, marisco y soja. Deja fuera las recetas que los llevan como ingrediente. No puede saber qué lleva cada marca ni si un producto tiene trazas, y no contempla otros alérgenos como el sésamo o la mostaza. No es una garantía.</p>
+      <div class="grid">
+        <div>
+          <h3>No es un médico ni un nutricionista</h3>
+          <p>Alimentia sirve para organizar las comidas de una casa y dar ideas. No diagnostica ni trata nada, y no sustituye a un médico ni a un dietista-nutricionista. No planifica menos calorías de las que consideramos seguras sin supervisión, ni pérdida de peso para menores de 18 años o personas con bajo peso. Si estás embarazada, tienes una enfermedad o una alergia grave, o se trata de la comida de un bebé, consúltalo con un profesional.</p>
+        </div>
+        <div>
+          <h3>Con alergias, las etiquetas se leen siempre</h3>
+          <p>Alimentia tiene en cuenta siete alérgenos: gluten, leche, huevo, frutos secos y cacahuete, pescado, marisco y soja. Deja fuera las recetas que los llevan como ingrediente. No puede saber qué lleva cada marca ni si un producto tiene trazas, y no contempla otros alérgenos como el sésamo o la mostaza. No es una garantía.</p>
+        </div>
       </div>
     </div>
   </section>
 
-  <section class="pricing" id="precios">
-    <div class="container">
+  <section class="cost" id="precios">
+    <div class="in">
       <h2>Lo que cuesta</h2>
-      <div class="pricing-grid">
-        <div class="pricing-card">
+      <div class="plans">
+        <div class="plan">
           <h3>Gratis</h3>
-          <div class="pricing-price">0 €</div>
-          <div class="pricing-period">sin límite de tiempo</div>
-          <ul class="pricing-features">
+          <p class="price">0 €</p>
+          <p class="per">sin límite de tiempo, con anuncios</p>
+          <ul>
             <li>El menú de la semana y las recetas paso a paso</li>
             <li>La lista de la compra y la despensa</li>
             <li>Vuestro recetario, hasta 100 recetas</li>
@@ -223,14 +274,13 @@
             <li>El registro de comidas, con lector de código de barras</li>
             <li>1 semana guardada para repetirla</li>
             <li>Hasta 7 personas además de ti</li>
-            <li>Con anuncios</li>
           </ul>
         </div>
-        <div class="pricing-card featured">
+        <div class="plan pay">
           <h3>Premium</h3>
-          <div class="pricing-price">7,49 €</div>
-          <div class="pricing-period">al mes, o 64,99 € al año</div>
-          <ul class="pricing-features">
+          <p class="price">7,49 €</p>
+          <p class="per">al mes, o 64,99 € al año</p>
+          <ul>
             <li>Todo lo de la versión gratuita, sin anuncios</li>
             <li>El menú con IA: le pides la semana con tus palabras</li>
             <li>Menú del cole: cenas que no repiten lo del comedor</li>
@@ -242,85 +292,79 @@
             <li>Grupo sin límite de personas</li>
             <li>Informe mensual del registro</li>
           </ul>
-          <a href="https://play.google.com/store/apps/details?id=com.alimentia.app" class="btn btn-primary btn-wide">Ver en Google Play</a>
+          <a class="play" href="https://play.google.com/store/apps/details?id=com.alimentia.app">Ver en Google Play</a>
         </div>
       </div>
-      <p class="pricing-note">Premium es una suscripción de Google Play que se renueva automáticamente. La cancelas cuando quieras desde Google Play. Las funciones con IA tienen un límite de usos. Los precios son los de España: fuera, Google Play te enseña el de tu país, en tu moneda, antes de suscribirte.</p>
+      <p class="note">Premium es una suscripción de Google Play que se renueva automáticamente. La cancelas cuando quieras desde Google Play. Las funciones con IA tienen un límite de usos. Los precios son los de España: fuera, Google Play te enseña el de tu país, en tu moneda, antes de suscribirte.</p>
     </div>
   </section>
 
-  <section class="faq" id="preguntas">
-    <div class="container">
+  <section class="ask" id="preguntas">
+    <div class="in">
       <h2>Por si te lo estás preguntando</h2>
-      <div class="faq-list">
-        <details>
-          <summary>¿Qué puedo hacer sin pagar?</summary>
-          <p>Casi todo lo del día a día: el menú de la semana, las recetas, la lista de la compra, la despensa, «¿Qué tengo en la nevera?», vuestro recetario, el registro de comidas y un grupo de hasta 7 personas además de ti. La versión gratuita lleva anuncios.</p>
-        </details>
-        <details>
-          <summary>¿Y si en casa no comemos todos lo mismo?</summary>
-          <p>Cada persona elige. Quien come el menú de casa pero no toma carne ni pescado, por ejemplo, tiene otro plato solo los días en que el de casa no le vale, lo más parecido posible. Quien necesita algo distinto del todo, como un hijo que entrena, puede tener su propio menú. Los bebés y los peques tienen siempre el suyo. Y el desayuno o la merienda de siempre se pueden dejar fijos para cada persona, con vuestras recetas. Las alergias de quienes comen el menú de casa se tienen en cuenta en ese menú; las de quien tiene menú propio, en el suyo.</p>
-        </details>
-        <details>
-          <summary>¿Puedo meter mis propias recetas?</summary>
-          <p>Sí, y es gratis: hasta 100. Las escribes, dices para quién son y entran en el menú y en la compra. Además, si le enseñas una receta en una foto, la app te la deja escrita: tres al mes con la cuenta gratuita. Con Premium, hasta 10 al día, también desde un enlace o un texto, y si no la tienes te la escribe a partir de lo que te apetezca. Tú las repasas antes de guardarlas.</p>
-        </details>
-        <details>
-          <summary>¿Es una app de dietas?</summary>
-          <p>No. Es para organizar las comidas de casa: ideas de menú, recetas y la compra. No hace falta pesarse ni contar nada para usarla. Las calorías de cada plato están ahí por si las quieres mirar, y quien quiera puede llevar un registro de lo que come.</p>
-        </details>
-        <details>
-          <summary>¿Sustituye a un nutricionista?</summary>
-          <p>No. Alimentia da ideas y orientación general para organizar la comida de una casa. No diagnostica ni trata enfermedades, y no sustituye el consejo de un médico o de un dietista-nutricionista.</p>
-        </details>
-        <details>
-          <summary>¿Qué hace exactamente la IA?</summary>
-          <p>Casi toda está en Premium: planifica la semana eligiendo entre las recetas de la app según lo que le pidas («esta semana poco tiempo», «más pescado»), estima las calorías de un plato a partir de una foto o de una descripción, lee el menú del comedor, deja escrita la receta que traigas a tu recetario y te escribe una nueva si le dices qué te apetece. Con la cuenta gratuita se usa para una cosa: dejar escrita la receta de una foto, tres al mes. Lo que lee lo repasas tú antes de usarlo. Son estimaciones y puede equivocarse. Si en casa hay alguna alergia, el menú con IA no inventa platos: elige entre las recetas de la app, que tienen los alérgenos revisados, y las tuyas en las que hayas confirmado que no llevan lo que se evita en casa. Y una receta que le pidas escribir, aunque sabe lo que evitáis, no entra en ningún menú hasta que tú confirmas que no lo lleva.</p>
-        </details>
-        <details>
-          <summary>¿Qué pasa con mis datos?</summary>
-          <p>La app guarda lo que le cuentas de tu casa (quién come, la edad de los niños, lo que cada uno no puede comer) y solo trata esos datos con tu consentimiento. El peso y la altura solo te los pide si eliges que calcule tus calorías con ellos. Los anuncios de la versión gratuita no son personalizados y solo se muestran después de pedirte permiso. Está todo en la <a href="privacidad.html">política de privacidad</a>.</p>
-        </details>
-        <details>
-          <summary>¿Cómo cancelo Premium?</summary>
-          <p>Desde Google Play, en Pagos y suscripciones. En la app hay un enlace directo en Perfil. Sigues teniendo Premium hasta que acabe el periodo que ya has pagado.</p>
-        </details>
-        <details>
-          <summary>¿Cómo elimino mi cuenta?</summary>
-          <p>En la app, en Perfil → Eliminar cuenta. Tus datos se borran en el momento. Si no puedes entrar en la app, aquí tienes <a href="eliminar-cuenta.html">cómo pedirlo</a>.</p>
-        </details>
-        <details>
-          <summary>¿En qué países está?</summary>
-          <p>En España, Perú, Argentina, México, Colombia y Chile. Al empezar dices dónde vives y el menú sale con los platos de allí, escritos como se dicen allí. Si tu país no está todavía, elige el que más se parezca a lo que se come en tu casa: iremos añadiendo más.</p>
-        </details>
-        <details>
-          <summary>¿Hay versión para iPhone?</summary>
-          <p>Todavía no. De momento Alimentia solo está en Android.</p>
-        </details>
-      </div>
-      <div class="closing">
-        <p>Que el domingo te pille con el menú hecho.</p>
-        <a href="https://play.google.com/store/apps/details?id=com.alimentia.app" class="btn btn-primary">Ver en Google Play</a>
-      </div>
+      <details>
+        <summary>¿Qué puedo hacer sin pagar?</summary>
+        <p>Casi todo lo del día a día: el menú de la semana, las recetas, la lista de la compra, la despensa, «¿Qué tengo en la nevera?», vuestro recetario, el registro de comidas y un grupo de hasta 7 personas además de ti. La versión gratuita lleva anuncios.</p>
+      </details>
+      <details>
+        <summary>¿Y si en casa no comemos todos lo mismo?</summary>
+        <p>Cada persona elige. Quien come el menú de casa pero no toma carne ni pescado, por ejemplo, tiene otro plato solo los días en que el de casa no le vale, lo más parecido posible. Quien necesita algo distinto del todo, como un hijo que entrena, puede tener su propio menú. Los bebés y los peques tienen siempre el suyo. Y el desayuno o la merienda de siempre se pueden dejar fijos para cada persona, con vuestras recetas. Las alergias de quienes comen el menú de casa se tienen en cuenta en ese menú; las de quien tiene menú propio, en el suyo.</p>
+      </details>
+      <details>
+        <summary>¿Puedo meter mis propias recetas?</summary>
+        <p>Sí, y es gratis: hasta 100. Las escribes, dices para quién son y entran en el menú y en la compra. Además, si le enseñas una receta en una foto, la app te la deja escrita: tres al mes con la cuenta gratuita. Con Premium, hasta 10 al día, también desde un enlace o un texto, y si no la tienes te la escribe a partir de lo que te apetezca. Tú las repasas antes de guardarlas.</p>
+      </details>
+      <details>
+        <summary>¿Es una app de dietas?</summary>
+        <p>No. Es para organizar las comidas de casa: ideas de menú, recetas y la compra. No hace falta pesarse ni contar nada para usarla. Las calorías de cada plato están ahí por si las quieres mirar, y quien quiera puede llevar un registro de lo que come.</p>
+      </details>
+      <details>
+        <summary>¿Sustituye a un nutricionista?</summary>
+        <p>No. Alimentia da ideas y orientación general para organizar la comida de una casa. No diagnostica ni trata enfermedades, y no sustituye el consejo de un médico o de un dietista-nutricionista.</p>
+      </details>
+      <details>
+        <summary>¿Qué hace exactamente la IA?</summary>
+        <p>Casi toda está en Premium: planifica la semana eligiendo entre las recetas de la app según lo que le pidas («esta semana poco tiempo», «más pescado»), estima las calorías de un plato a partir de una foto o de una descripción, lee el menú del comedor, deja escrita la receta que traigas a tu recetario y te escribe una nueva si le dices qué te apetece. Con la cuenta gratuita se usa para una cosa: dejar escrita la receta de una foto, tres al mes. Lo que lee lo repasas tú antes de usarlo. Son estimaciones y puede equivocarse. Si en casa hay alguna alergia, el menú con IA no inventa platos: elige entre las recetas de la app, que tienen los alérgenos revisados, y las tuyas en las que hayas confirmado que no llevan lo que se evita en casa. Y una receta que le pidas escribir, aunque sabe lo que evitáis, no entra en ningún menú hasta que tú confirmas que no lo lleva.</p>
+      </details>
+      <details>
+        <summary>¿Qué pasa con mis datos?</summary>
+        <p>La app guarda lo que le cuentas de tu casa (quién come, la edad de los niños, lo que cada uno no puede comer) y solo trata esos datos con tu consentimiento. El peso y la altura solo te los pide si eliges que calcule tus calorías con ellos. Los anuncios de la versión gratuita no son personalizados y solo se muestran después de pedirte permiso. Está todo en la <a href="privacidad.html">política de privacidad</a>.</p>
+      </details>
+      <details>
+        <summary>¿Cómo cancelo Premium?</summary>
+        <p>Desde Google Play, en Pagos y suscripciones. En la app hay un enlace directo en Perfil. Sigues teniendo Premium hasta que acabe el periodo que ya has pagado.</p>
+      </details>
+      <details>
+        <summary>¿Cómo elimino mi cuenta?</summary>
+        <p>En la app, en Perfil → Eliminar cuenta. Tus datos se borran en el momento. Si no puedes entrar en la app, aquí tienes <a href="eliminar-cuenta.html">cómo pedirlo</a>.</p>
+      </details>
+      <details>
+        <summary>¿En qué países está?</summary>
+        <p>En España, Perú, Argentina, México, Colombia y Chile. Al empezar dices dónde vives y el menú sale con los platos de allí, escritos como se dicen allí. Si tu país no está todavía, elige el que más se parezca a lo que se come en tu casa: iremos añadiendo más.</p>
+      </details>
+      <details>
+        <summary>¿Hay versión para iPhone?</summary>
+        <p>Todavía no. De momento Alimentia solo está en Android.</p>
+      </details>
     </div>
   </section>
 
   <section class="about">
-    <div class="container">
-      <div class="about-card">
-        <img class="about-photo" src="img/tupi.jpg" alt="Tupi, un tupper de lentejas con tupé" width="64" height="64" loading="lazy">
-        <div>
-          <h3>La nevera de Tupi</h3>
-          <p>Tupi es un tupper de lentejas con mucho tupé. Cada día cuenta, en un vídeo corto, una curiosidad o un truco de la comida de casa, como cuántos días aguanta lo cocinado en la nevera. Síguelo donde más te guste:</p>
-          <div class="social-links">
-            <a href="https://www.instagram.com/alimentiaapp/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>Instagram</a>
-            <a href="https://www.tiktok.com/@alimentiaapp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 7.917v4.034a9.948 9.948 0 0 1 -5 -1.951v4.5a6.5 6.5 0 1 1 -8 -6.326v4.326a2.5 2.5 0 1 0 4 2v-11.5h4.083a6.005 6.005 0 0 0 4.917 4.917z"/></svg>TikTok</a>
-            <a href="https://www.youtube.com/@alimentiaapp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>YouTube</a>
-            <a href="https://www.facebook.com/people/Alimentia/61596910106424/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>Facebook</a>
+    <div class="in">
+      <div class="grid">
+        <div class="tupi">
+          <img src="img/tupi.jpg" alt="Tupi, un tupper de lentejas con tupé" width="72" height="72" loading="lazy">
+          <div>
+            <h3>La nevera de Tupi</h3>
+            <p>Tupi es un tupper de lentejas con mucho tupé. Cada día cuenta, en un vídeo corto, una curiosidad o un truco de la comida de casa, como cuántos días aguanta lo cocinado en la nevera. Síguelo donde más te guste:</p>
+            <div class="social">
+              <a href="https://www.instagram.com/alimentiaapp/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>Instagram</a>
+              <a href="https://www.tiktok.com/@alimentiaapp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 7.917v4.034a9.948 9.948 0 0 1 -5 -1.951v4.5a6.5 6.5 0 1 1 -8 -6.326v4.326a2.5 2.5 0 1 0 4 2v-11.5h4.083a6.005 6.005 0 0 0 4.917 4.917z"/></svg>TikTok</a>
+              <a href="https://www.youtube.com/@alimentiaapp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>YouTube</a>
+              <a href="https://www.facebook.com/people/Alimentia/61596910106424/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>Facebook</a>
+            </div>
           </div>
         </div>
-      </div>
-      <div class="about-card">
         <div>
           <h3>Alimentia, hecha para las familias</h3>
           <p>Cualquier idea o mejora es bienvenida. Escríbeme directamente a <a href="mailto:alimentiaapp@gmail.com">alimentiaapp@gmail.com</a>.</p>
@@ -331,24 +375,84 @@
 
   </main>
 
-  <footer>
-    <div class="container">
-      <div class="footer-social">
-        <a href="https://www.instagram.com/alimentiaapp/" target="_blank" rel="noopener" aria-label="Alimentia en Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
-        <a href="https://www.tiktok.com/@alimentiaapp" target="_blank" rel="noopener" aria-label="Alimentia en TikTok" title="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 7.917v4.034a9.948 9.948 0 0 1 -5 -1.951v4.5a6.5 6.5 0 1 1 -8 -6.326v4.326a2.5 2.5 0 1 0 4 2v-11.5h4.083a6.005 6.005 0 0 0 4.917 4.917z"/></svg></a>
-        <a href="https://www.youtube.com/@alimentiaapp" target="_blank" rel="noopener" aria-label="Alimentia en YouTube" title="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg></a>
-        <a href="https://www.facebook.com/people/Alimentia/61596910106424/" target="_blank" rel="noopener" aria-label="Alimentia en Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
-      </div>
-      <div class="footer-links">
+  <footer class="end">
+    <div class="in">
+      <h2>Que el domingo te pille <em>con el menú hecho.</em></h2>
+      <div class="cta"><a class="play" href="https://play.google.com/store/apps/details?id=com.alimentia.app">Descargar en Google Play</a></div>
+      <div class="foot">
+        <div class="icons">
+          <a href="https://www.instagram.com/alimentiaapp/" target="_blank" rel="noopener" aria-label="Alimentia en Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+          <a href="https://www.tiktok.com/@alimentiaapp" target="_blank" rel="noopener" aria-label="Alimentia en TikTok" title="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 7.917v4.034a9.948 9.948 0 0 1 -5 -1.951v4.5a6.5 6.5 0 1 1 -8 -6.326v4.326a2.5 2.5 0 1 0 4 2v-11.5h4.083a6.005 6.005 0 0 0 4.917 4.917z"/></svg></a>
+          <a href="https://www.youtube.com/@alimentiaapp" target="_blank" rel="noopener" aria-label="Alimentia en YouTube" title="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg></a>
+          <a href="https://www.facebook.com/people/Alimentia/61596910106424/" target="_blank" rel="noopener" aria-label="Alimentia en Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+        </div>
         <a href="privacidad.html">Política de privacidad</a>
         <a href="condiciones.html">Condiciones de uso</a>
         <a href="eliminar-cuenta.html">Eliminar cuenta</a>
         <a href="aviso-legal.html">Aviso legal</a>
         <a href="mailto:alimentiaapp@gmail.com">Contacto</a>
       </div>
-      <p>&copy; 2026 Alimentia. Todos los derechos reservados.</p>
+      <p class="rights">&copy; 2026 Alimentia. Todos los derechos reservados.</p>
     </div>
   </footer>
+
+  <script>
+  (function () {
+    var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    // the belt of dishes: each row is written twice so that it can drift without a seam
+    var belt = document.getElementById('belt');
+    if (belt && !calm) {
+      [].forEach.call(belt.querySelectorAll('.row'), function (row) {
+        [].slice.call(row.children).forEach(function (dish) {
+          var copy = dish.cloneNode(true);
+          copy.setAttribute('aria-hidden', 'true');
+          row.appendChild(copy);
+        });
+      });
+      belt.classList.add('moves');
+    }
+
+    // a link to a part that is folded opens it
+    function unfold() {
+      var id = location.hash.slice(1), part = id && document.getElementById(id);
+      if (part && part.tagName === 'DETAILS') part.open = true;
+    }
+    window.addEventListener('hashchange', unfold);
+    unfold();
+
+    var bar = document.getElementById('bar'), cover = document.getElementById('top'), stage = document.getElementById('stage');
+    var steps = [].slice.call(document.querySelectorAll('.step')), screens = [].slice.call(document.querySelectorAll('#screen img'));
+    var box = document.getElementById('steps'), fill = document.getElementById('fill');
+
+    function show(i) {
+      steps.forEach(function (s, n) { s.classList.toggle('on', n === i); s.classList.toggle('done', n < i); });
+      screens.forEach(function (img, n) { img.classList.toggle('on', n === i); });
+    }
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (seen) {
+        seen.forEach(function (e) { if (e.isIntersecting) show(steps.indexOf(e.target)); });
+      }, { rootMargin: '-48% 0px -48% 0px' });
+      steps.forEach(function (s) { io.observe(s); });
+    } else {
+      steps.forEach(function (s) { s.classList.add('on'); });
+    }
+
+    var waiting = false;
+    function frame() {
+      waiting = false;
+      var y = window.scrollY || 0;
+      bar.classList.toggle('lit', cover.getBoundingClientRect().bottom < 70);
+      if (!calm && stage && y < 900) stage.style.transform = 'translateY(' + (y * -0.06).toFixed(1) + 'px)';
+      var r = box.getBoundingClientRect(), mid = window.innerHeight / 2;
+      var done = Math.max(0, Math.min(1, (mid - r.top) / r.height));
+      fill.style.height = (done * 100).toFixed(1) + '%';
+    }
+    window.addEventListener('scroll', function () { if (!waiting) { waiting = true; requestAnimationFrame(frame); } }, { passive: true });
+    window.addEventListener('resize', frame);
+    frame();
+  })();
+  </script>
 
 </body>
 </html>
