@@ -24,7 +24,7 @@ html { -webkit-text-size-adjust: 100%; }
 body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--text); font-weight: 600; font-size: 16px; line-height: 1.45; }
 .wrap { max-width: 1160px; margin: 0 auto; padding-block: 0 56px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
 a { color: var(--green); }
-a:focus-visible, button:focus-visible, input:focus-visible { outline: 2px solid var(--green); outline-offset: 2px; }
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 2px solid var(--green); outline-offset: 2px; }
 iframe.paper { position: fixed; right: 0; bottom: 0; width: 0; height: 0; border: 0; visibility: hidden; }
 
 .sketch { font-size: 13px; color: var(--ink-3); padding: 10px 0; margin: 0; border-bottom: 1px solid var(--line-soft); }
@@ -108,17 +108,40 @@ table.week td.gone .dish { text-decoration: line-through; text-decoration-color:
 .recipe .plate { display: block; width: 100%; max-height: 300px; object-fit: cover; margin-top: 14px; }
 .steps { margin: 6px 0 0; padding-left: 22px; display: grid; gap: 10px; max-width: 60ch; }
 .steps li::marker { font-family: var(--display); font-weight: 600; color: var(--green); }
-.lead.pick { margin-top: 34px; padding-top: 18px; border-top: 1px solid var(--line); }
 
 /* the sign-in */
 form { display: grid; gap: 14px; margin-top: 14px; }
 .field { display: grid; gap: 5px; }
 .field > span { font-size: 13px; font-weight: 800; color: var(--ink-2); }
-input[type="email"], input[type="password"] { font: inherit; color: var(--ink); background: transparent; border: 0; border-bottom: 1px solid var(--ink-3); border-radius: 0; padding: 7px 0; width: 100%; }
+.field small, .checks small { font-size: 13px; color: var(--ink-3); }
+input[type="email"], input[type="password"], input[type="text"], input[type="number"], select { font: inherit; color: var(--ink); background: transparent; border: 0; border-bottom: 1px solid var(--ink-3); border-radius: 0; padding: 7px 0; width: 100%; }
+select option { background: var(--paper); color: var(--ink); }
+textarea { font: inherit; color: var(--ink); background: transparent; border: 1px solid var(--ink-3); border-radius: 0; padding: 10px; width: 100%; min-height: 104px; resize: vertical; line-height: 1.5; }
+input::placeholder { color: var(--ink-3); opacity: 1; }
+input[type="checkbox"], input[type="radio"] { accent-color: var(--green-fill); width: 17px; height: 17px; margin: 0; flex: none; }
 .enter { max-width: 400px; margin-top: 18px; }
 .rule { display: flex; align-items: center; gap: 12px; color: var(--ink-3); font-size: 13px; margin: 0; }
 .rule::before, .rule::after { content: ""; flex: 1; border-top: 1px solid var(--line); }
 .ghost { font: inherit; font-weight: 800; color: var(--ink); background: none; border: 1px solid var(--ink); border-radius: 6px; padding: 10px 20px; cursor: pointer; }
+
+/* writing a recipe */
+.trio { display: grid; grid-template-columns: minmax(0, 9fr) minmax(0, 5fr) minmax(0, 5fr); gap: 14px; align-items: end; }
+fieldset { border: 0; padding: 0; margin: 0; min-width: 0; }
+legend { padding: 0; font-size: 13px; font-weight: 800; color: var(--ink-2); }
+.ticks { display: flex; flex-wrap: wrap; gap: 2px 22px; }
+.tick { display: inline-flex; align-items: center; gap: 8px; min-height: 34px; cursor: pointer; }
+.tick:has(input:disabled) { cursor: default; }
+.tick.strong { align-items: flex-start; min-height: 0; font-weight: 800; }
+.tick.strong input { margin-top: 3px; }
+.checks { display: grid; gap: 14px; }
+.checks:empty, .read:empty { display: none; }
+.read .rows { margin-top: 2px; }
+.note.confirm { display: grid; gap: 8px; margin: 0; max-width: none; }
+.note.confirm p { margin: 0; }
+#r-who-note small { display: block; }
+#r-who-note .fine { margin-top: 4px; }
+.jump { display: none; margin-left: 10px; font-size: 14px; }
+@media (max-width: 760px) { .jump { display: inline; } }
 
 /* the log */
 .chart { margin-top: 16px; }
