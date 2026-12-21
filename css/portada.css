@@ -112,6 +112,7 @@ section[id], details[id] { scroll-margin-top: 84px; }
 .also h2, .plain h2, .cost h2, .ask h2, .deep h2 { font-size: clamp(28px, 3.6vw, 44px); line-height: 1.08; }
 .lede { color: var(--ink-2); margin-top: 12px; max-width: 38em; font-size: 19px; }
 .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 38px 56px; margin-top: 36px; }
+.also .grid p a { color: var(--green); }
 .grid h3 { font-size: 23px; line-height: 1.15; }
 .grid p { color: var(--ink-2); margin-top: 10px; }
 .grid p.plus { font-size: 16px; }
