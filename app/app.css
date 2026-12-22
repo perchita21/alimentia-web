@@ -166,6 +166,10 @@ legend { padding: 0; font-size: 13px; font-weight: 800; color: var(--ink-2); }
 .ad-side2 .ad-sketch { min-height: 560px; }
 .ad-foot { margin-top: 44px; padding-top: 16px; border-top: 1px solid var(--line); min-height: 130px; }
 .ad:has(ins[data-ad-status="unfilled"]) { display: none; }
+/* Until Google has put an advert in a place it takes no room and has no word above it: a place that waits (for the
+   answer to the consent notice, or for a site still under review) is not a hole in the page. It keeps its width,
+   which is what Google measures. */
+.ad:has(ins):not(:has(ins[data-ad-status="filled"])) { height: 0; min-height: 0; margin: 0; padding: 0; border: 0; overflow: hidden; }
 @media print { .ad { display: none; } }
 
 /* the log */
