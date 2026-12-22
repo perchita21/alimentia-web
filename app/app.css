@@ -82,6 +82,20 @@ table.week td.gone .dish { text-decoration: line-through; text-decoration-color:
 .aisle h3 { font-family: var(--display); font-weight: 600; font-size: 19px; margin: 22px 0 2px; padding-bottom: 6px; border-bottom: 1px solid var(--ink); }
 .aisle .item { display: flex; gap: 10px; align-items: baseline; padding: 9px 0; border-bottom: 1px solid var(--line-soft); }
 .aisle .item span { flex: 1; min-width: 0; }
+/* a product that can be ticked: the whole line is pressed, and what is in the trolley is struck */
+.aisle .item.pick { cursor: pointer; align-items: center; }
+.aisle .item.pick input { flex: none; width: 17px; height: 17px; margin: 0; }
+.aisle .item.got span { text-decoration: line-through; text-decoration-thickness: 1px; color: var(--ink-3); }
+.aisle .item.got i { color: var(--ink-3); }
+.acts .count { margin: 0; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+/* the log: the dishes of today to mark as eaten, and the line to note something else */
+.aisle.eaten { margin-top: 2px; border-top: 1px solid var(--ink); }
+.aisle.eaten .item b { font-weight: 700; margin-right: 6px; }
+.aisle.eaten .item input:disabled { opacity: 0.55; }
+#f-note { margin-top: 30px; }
+.note-row { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr) minmax(0, 3fr); gap: 14px; margin-top: 6px; }
+@media (max-width: 520px) { .note-row { grid-template-columns: minmax(0, 1fr); } }
+.rows > li .link { font-size: 13px; }
 .aisle .item i, .rows i { font-style: normal; color: var(--ink-2); font-variant-numeric: tabular-nums; white-space: nowrap; }
 
 .two { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 44px; margin-top: 16px; }
@@ -142,6 +156,17 @@ legend { padding: 0; font-size: 13px; font-weight: 800; color: var(--ink-2); }
 #r-who-note .fine { margin-top: 4px; }
 .jump { display: none; margin-left: 10px; font-size: 14px; }
 @media (max-width: 760px) { .jump { display: inline; } }
+
+/* adverts: a word above, room kept so that the page does not jump when one arrives, and nothing when Google has none */
+.ad { margin: 0; }
+.ad-label { font-size: 11px; font-weight: 700; letter-spacing: 0.04em; color: var(--ink-3); margin: 0 0 6px; }
+.ad-side, .ad-side2 { margin-top: 28px; min-height: 280px; }
+.ad-sketch { display: grid; place-items: center; min-height: inherit; border: 1px dashed var(--line); color: var(--ink-3); font-size: 12px; }
+.ad-foot .ad-sketch { min-height: 100px; }
+.ad-side2 .ad-sketch { min-height: 560px; }
+.ad-foot { margin-top: 44px; padding-top: 16px; border-top: 1px solid var(--line); min-height: 130px; }
+.ad:has(ins[data-ad-status="unfilled"]) { display: none; }
+@media print { .ad { display: none; } }
 
 /* the log */
 .chart { margin-top: 16px; }
