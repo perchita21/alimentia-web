@@ -178,6 +178,14 @@ section[id], details[id] { scroll-margin-top: 84px; }
 .foot .icons a { display: inline-flex; }
 .rights { font-size: 14px; color: var(--on-forest-2); margin-top: 18px; }
 
+/* the adverts: a band between two parts of the page, with its word above. A place takes no room until Google has
+   put an advert in it (it keeps its width, which is what Google measures), and one Google leaves empty is gone. */
+.ad { padding: 56px 0 0; }
+.ad-label { font-size: 12px; font-weight: 800; letter-spacing: .05em; color: var(--ink-2); margin: 0 0 8px; }
+.ad:has(ins[data-ad-status="unfilled"]) { display: none; }
+.ad:not(:has(ins[data-ad-status="filled"])) { height: 0; padding: 0; overflow: hidden; }
+@media print { .ad { display: none; } }
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .step, .pin .phone img, .bar, .play { transition: none !important; }
