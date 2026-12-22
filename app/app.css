@@ -82,6 +82,12 @@ table.week td.gone .dish { text-decoration: line-through; text-decoration-color:
 .aisle h3 { font-family: var(--display); font-weight: 600; font-size: 19px; margin: 22px 0 2px; padding-bottom: 6px; border-bottom: 1px solid var(--ink); }
 .aisle .item { display: flex; gap: 10px; align-items: baseline; padding: 9px 0; border-bottom: 1px solid var(--line-soft); }
 .aisle .item span { flex: 1; min-width: 0; }
+/* what the shopping costs, and what the menu uses of a pack */
+.cost { margin: 18px 0 0; color: var(--ink-2); font-size: 14px; }
+.cost b { font-family: var(--display); font-weight: 600; font-size: 24px; color: var(--ink); margin-right: 8px; }
+.aisle h3 { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+.aisle h3 small { font-family: var(--text, inherit); font-weight: 400; font-size: 14px; color: var(--ink-2); white-space: nowrap; }
+.aisle .item span small { display: block; font-size: 13px; color: var(--ink-2); text-decoration: none; }
 /* a product that can be ticked: the whole line is pressed, and what is in the trolley is struck */
 .aisle .item.pick { cursor: pointer; align-items: center; }
 .aisle .item.pick input { flex: none; width: 17px; height: 17px; margin: 0; }
