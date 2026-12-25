@@ -30,6 +30,8 @@ section { padding: 46px 0; } h2 { font-size: clamp(28px, 4vw, 40px); } .lead { c
 .dish { display: block; width: 100%; text-align: left; background: none; border: 0; padding: 2px 0 6px; font: 600 21px/1.2 var(--display); text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 5px; }
 .dish:hover, .dish[aria-expanded=true] { text-decoration-color: var(--green); }
 .rest { font-size: 15px; color: var(--ink-2); line-height: 1.4; } .rest b { color: var(--ink); }
+.tot { color: var(--ember); margin-top: 6px; } .mini { font-size: 18px; } .rest .mini { font: 700 15px/1.35 var(--text); padding: 3px 0; } .rest .tot { font-size: 13px; margin-top: 2px; } .rest .mini + br { display: none; }
+.note { padding-top: 0; } .note p { margin-top: 12px; max-width: 44em; } .kinds { padding-bottom: 0; } .kinds .more { columns: 3 220px; }
 .rec { grid-column: 1 / -1; background: var(--paper-2); padding: 22px; margin-top: 14px; display: grid; grid-template-columns: 280px 1fr; gap: 20px 34px; }
 .js .rec:not(.open) { display: none; } html:not(.js) .tip, html:not(.js) .print { display: none; }
 .rec h4 { font-size: 26px; grid-column: 1 / -1; } .rec ul { padding: 0; list-style: none; } .rec li b { text-align: right; } .rec ul li { display: flex; justify-content: space-between; gap: 12px; border-bottom: 1px solid #DDD6C4; padding: 5px 0; } .rec ol { padding-left: 22px; } .rec ol li { margin-bottom: 9px; }
@@ -50,10 +52,10 @@ section { padding: 46px 0; } h2 { font-size: clamp(28px, 4vw, 40px); } .lead { c
 @media print {
   @page { size: A4; margin: 12mm; }
   html, body { background: #fff; font-size: 11pt; } .in { max-width: none; padding: 0; }
-  .bar, .say, .lands, .acts, .tip, .ad, .own, .others, .foot, .skip, .rec, .day small, #semana h2, .shop .lead { display: none !important; }
+  .bar, .say, .lands, .acts, .tip, .ad, .own, .kinds, .others, .foot, .skip, .rec, .day small, #semana h2, .shop .lead { display: none !important; }
   .top { background: none; color: #000; padding: 0 0 4mm; } .top h1 { font-size: 24pt; } .top h1 em { font-size: 14pt; color: #333; }
   section { padding: 0; } .days { margin: 0; border-bottom: 1px solid #999; } .day { grid-template-columns: 27mm 1fr 1fr 44mm; gap: 1mm 5mm; padding: 4.6mm 0; border-color: #999; break-inside: avoid; }
-  .day h3 { font-size: 14pt; grid-column: auto; } .rest { grid-column: auto; font-size: 9pt; } .k { font-size: 8.5pt; } .dish { font-size: 13pt; text-decoration: none; padding: 0; }
+  .day h3 { font-size: 14pt; grid-column: auto; } .rest { grid-column: auto; font-size: 9pt; } .k { font-size: 8.5pt; } .dish { font-size: 13pt; text-decoration: none; padding: 0; } .dish.mini { font-size: 10.5pt; } .rest .dish.mini { font-size: 9pt; } .tot { font-size: 8pt; margin-top: 1mm; } .note { break-inside: avoid; padding-top: 5mm; } .note h2 { font-size: 12pt; } .note p { font-size: 9pt; margin-top: 1mm; }
   .shop { background: none; break-before: page; } .sum { font-size: 14pt; margin-top: 2mm; } .cols { columns: 3; column-gap: 8mm; margin-top: 5mm; } .aisle { margin-bottom: 5mm; } .aisle h3 { font-size: 12pt; } .aisle h3 i { font-size: 9pt; } .aisle p { font-size: 9.5pt; padding: 1mm 0; border-color: #ccc; }
   .fine { font-size: 8pt; }
 }
