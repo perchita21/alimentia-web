@@ -113,7 +113,7 @@ section[id], details[id] { scroll-margin-top: 84px; }
 .also { padding: 84px 0 30px; }
 .also h2, .plain h2, .cost h2, .ask h2, .deep h2 { font-size: clamp(28px, 3.6vw, 44px); line-height: 1.08; }
 .lede { color: var(--ink-2); margin-top: 12px; max-width: 38em; font-size: 19px; }
-.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 38px 56px; margin-top: 36px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(290px, 100%), 1fr)); gap: 38px 56px; margin-top: 36px; }
 .also .grid p a { color: var(--green); }
 .grid h3 { font-size: 23px; line-height: 1.15; }
 .grid p { color: var(--ink-2); margin-top: 10px; }
@@ -134,11 +134,11 @@ section[id], details[id] { scroll-margin-top: 84px; }
 
 /* what it does not do */
 .plain { background: var(--paper-2); padding: 84px 0; }
-.plain .grid { grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); }
+.plain .grid { grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); }
 
 /* prices */
 .cost { padding: 84px 0; }
-.plans { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 26px; margin-top: 34px; align-items: start; }
+.plans { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(290px, 100%), 1fr)); gap: 26px; margin-top: 34px; align-items: start; }
 .plan { background: var(--paper-2); border-radius: 22px; padding: 34px 32px; }
 .plan.pay { background: var(--forest); color: var(--on-forest); box-shadow: 0 30px 60px rgba(14, 74, 56, .28); }
 .plan h3 { font-size: 26px; }
@@ -159,7 +159,7 @@ section[id], details[id] { scroll-margin-top: 84px; }
 
 /* who is behind */
 .about { padding: 84px 0; }
-.about .grid { margin-top: 0; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); }
+.about .grid { margin-top: 0; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); }
 .tupi { display: flex; gap: 20px; align-items: flex-start; }
 .tupi img { width: 72px; height: 72px; border-radius: 50%; object-fit: cover; flex: none; }
 .tupi > div { min-width: 0; }
