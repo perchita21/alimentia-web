@@ -46,7 +46,7 @@ aside p { margin: 0 0 8px; }
 aside .link { font-size: 14px; }
 @media (max-width: 860px) { .page { grid-template-columns: minmax(0, 1fr); gap: 34px; } }
 
-h1 { font-family: var(--display); font-weight: 600; font-size: clamp(26px, 3.4vw, 36px); line-height: 1.12; letter-spacing: -0.4px; margin: 0; text-wrap: balance; max-width: 26em; }
+h1 { font-family: var(--display); font-weight: 600; font-size: clamp(26px, 3.4vw, 36px); line-height: 1.12; letter-spacing: -0.4px; margin: 0; text-wrap: balance; max-width: 26em; overflow-wrap: anywhere; }
 h1 em { color: var(--green); }
 .lead { color: var(--ink-2); margin: 8px 0 0; max-width: 62ch; }
 .lead.wait { margin-top: 0; }
@@ -57,7 +57,9 @@ h1 em { color: var(--green); }
 .link { font: inherit; font-weight: 700; background: none; border: 0; padding: 0; color: var(--green); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
 .fine { font-size: 14px; color: var(--ink-3); margin: 14px 0 0; max-width: 70ch; }
 .fine.first, .fine.count { margin-top: 0; }
-h2.sec { font-family: var(--display); font-weight: 600; font-size: 22px; line-height: 1.2; margin: 34px 0 4px; padding-top: 18px; border-top: 1px solid var(--line); }
+h2.sec { overflow-wrap: anywhere; font-family: var(--display); font-weight: 600; font-size: 22px; line-height: 1.2; margin: 34px 0 4px; padding-top: 18px; border-top: 1px solid var(--line); }
+.wrong { font-size: 14px; font-weight: 700; color: var(--accent); }
+.wrong:empty { display: none; }
 .said { font-size: 14px; color: var(--green); min-height: 20px; margin: 6px 0 0; }
 
 /* the week */
@@ -68,6 +70,8 @@ table.week thead th { font-weight: 800; font-size: 13px; color: var(--ink-2); bo
 table.week thead th b { display: block; font-family: var(--display); font-weight: 600; font-size: 22px; color: var(--ink); font-variant-numeric: tabular-nums; }
 table.week thead th.today, table.week thead th.today b { color: var(--green); }
 table.week th[scope="row"], table.week thead th:first-child { width: 92px; }
+/* (what a row is stays in sight when the week is moved sideways) */
+table.week th[scope="row"], table.week thead th:first-child { position: sticky; left: 0; background: var(--paper); z-index: 1; }
 table.week th[scope="row"] { font-size: 13px; font-weight: 800; color: var(--accent); }
 table.week td.today { background: var(--green-wash); }
 table.week .gone, table.week thead th.gone b { color: var(--ink-3); }
@@ -204,7 +208,16 @@ legend { padding: 0; font-size: 13px; font-weight: 800; color: var(--ink-2); }
    answer to the consent notice, or for a site still under review) is not a hole in the page. It keeps its width,
    which is what Google measures. */
 .ad:has(ins):not(:has(ins[data-ad-status="filled"])) { height: 0; min-height: 0; margin: 0; padding: 0; border: 0; overflow: hidden; }
-@media print { .ad { display: none; } }
+/* the browser's own Print: what is being read, and nothing of what is around it */
+@media print {
+  :root { --paper: #FFFFFF; --ink: #1E2B24; --ink-2: #55635B; --ink-3: #6B776F; --line: #DDD8CA; --line-soft: #ECE8DC; --green: #14785A; --accent: #B5561C; --green-wash: #FFFFFF; --wash: #FFFFFF; }
+  .ad, .sketch, .index, .who, .page > aside, .acts, .said, .jump, .back, form, #write { display: none !important; }
+  .page { display: block; }
+  .scroll { overflow: visible; }
+  table.week { min-width: 0; }
+  table.week th[scope="row"], table.week thead th:first-child { position: static; }
+  .steps li, .aisle .item, .rows > li { break-inside: avoid; }
+}
 
 /* the log */
 .chart { margin-top: 16px; }
