@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://alimentia.es/</loc></url>
   <url><loc>https://alimentia.es/menu-semanal/</loc></url>
+  <url><loc>https://alimentia.es/alternativa-a-ekilu/</loc></url>
   <url><loc>https://alimentia.es/menu-semanal/espana/</loc></url>
   <url><loc>https://alimentia.es/menu-semanal/espana/2027-01-04/</loc></url>
   <url><loc>https://alimentia.es/menu-semanal/espana/2027-01-11/</loc></url>
@@ -11,6 +12,9 @@
   <url><loc>https://alimentia.es/menu-semanal/espana/2027-02-08/</loc></url>
   <url><loc>https://alimentia.es/menu-semanal/espana/2027-02-15/</loc></url>
   <url><loc>https://alimentia.es/menu-semanal/espana/2027-02-22/</loc></url>
+  <url><loc>https://alimentia.es/menu-semanal/espana/economico/</loc></url>
+  <url><loc>https://alimentia.es/menu-semanal/espana/sin-gluten/</loc></url>
+  <url><loc>https://alimentia.es/menu-semanal/espana/con-bebe/</loc></url>
   <url><loc>https://alimentia.es/menu-semanal/mexico/</loc></url>
   <url><loc>https://alimentia.es/menu-semanal/mexico/2027-01-04/</loc></url>
   <url><loc>https://alimentia.es/menu-semanal/mexico/2027-01-11/</loc></url>
@@ -20,6 +24,9 @@
   <url><loc>https://alimentia.es/menu-semanal/mexico/2027-02-08/</loc></url>
   <url><loc>https://alimentia.es/menu-semanal/mexico/2027-02-15/</loc></url>
   <url><loc>https://alimentia.es/menu-semanal/mexico/2027-02-22/</loc></url>
+  <url><loc>https://alimentia.es/menu-semanal/mexico/economico/</loc></url>
+  <url><loc>https://alimentia.es/menu-semanal/mexico/sin-gluten/</loc></url>
+  <url><loc>https://alimentia.es/menu-semanal/mexico/con-bebe/</loc></url>
   <url><loc>https://alimentia.es/menu-semanal/peru/</loc></url>
   <url><loc>https://alimentia.es/menu-semanal/peru/2027-01-04/</loc></url>
   <url><loc>https://alimentia.es/menu-semanal/peru/2027-01-11/</loc></url>
@@ -29,6 +36,9 @@
   <url><loc>https://alimentia.es/menu-semanal/peru/2027-02-08/</loc></url>
   <url><loc>https://alimentia.es/menu-semanal/peru/2027-02-15/</loc></url>
   <url><loc>https://alimentia.es/menu-semanal/peru/2027-02-22/</loc></url>
+  <url><loc>https://alimentia.es/menu-semanal/peru/economico/</loc></url>
+  <url><loc>https://alimentia.es/menu-semanal/peru/sin-gluten/</loc></url>
+  <url><loc>https://alimentia.es/menu-semanal/peru/con-bebe/</loc></url>
   <url><loc>https://alimentia.es/menu-semanal/argentina/</loc></url>
   <url><loc>https://alimentia.es/menu-semanal/argentina/2027-01-04/</loc></url>
   <url><loc>https://alimentia.es/menu-semanal/argentina/2027-01-11/</loc></url>
@@ -38,6 +48,9 @@
   <url><loc>https://alimentia.es/menu-semanal/argentina/2027-02-08/</loc></url>
   <url><loc>https://alimentia.es/menu-semanal/argentina/2027-02-15/</loc></url>
   <url><loc>https://alimentia.es/menu-semanal/argentina/2027-02-22/</loc></url>
+  <url><loc>https://alimentia.es/menu-semanal/argentina/economico/</loc></url>
+  <url><loc>https://alimentia.es/menu-semanal/argentina/sin-gluten/</loc></url>
+  <url><loc>https://alimentia.es/menu-semanal/argentina/con-bebe/</loc></url>
   <url><loc>https://alimentia.es/menu-semanal/colombia/</loc></url>
   <url><loc>https://alimentia.es/menu-semanal/colombia/2027-01-04/</loc></url>
   <url><loc>https://alimentia.es/menu-semanal/colombia/2027-01-11/</loc></url>
@@ -47,6 +60,9 @@
   <url><loc>https://alimentia.es/menu-semanal/colombia/2027-02-08/</loc></url>
   <url><loc>https://alimentia.es/menu-semanal/colombia/2027-02-15/</loc></url>
   <url><loc>https://alimentia.es/menu-semanal/colombia/2027-02-22/</loc></url>
+  <url><loc>https://alimentia.es/menu-semanal/colombia/economico/</loc></url>
+  <url><loc>https://alimentia.es/menu-semanal/colombia/sin-gluten/</loc></url>
+  <url><loc>https://alimentia.es/menu-semanal/colombia/con-bebe/</loc></url>
   <url><loc>https://alimentia.es/menu-semanal/chile/</loc></url>
   <url><loc>https://alimentia.es/menu-semanal/chile/2027-01-04/</loc></url>
   <url><loc>https://alimentia.es/menu-semanal/chile/2027-01-11/</loc></url>
@@ -56,4 +72,7 @@
   <url><loc>https://alimentia.es/menu-semanal/chile/2027-02-08/</loc></url>
   <url><loc>https://alimentia.es/menu-semanal/chile/2027-02-15/</loc></url>
   <url><loc>https://alimentia.es/menu-semanal/chile/2027-02-22/</loc></url>
+  <url><loc>https://alimentia.es/menu-semanal/chile/economico/</loc></url>
+  <url><loc>https://alimentia.es/menu-semanal/chile/sin-gluten/</loc></url>
+  <url><loc>https://alimentia.es/menu-semanal/chile/con-bebe/</loc></url>
 </urlset>
